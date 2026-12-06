@@ -15,7 +15,7 @@ the rule, the project path and the full command. Everything else runs exactly as
 before: safe commands print nothing and exit 0, so your existing permission rules
 and auto-approve settings are untouched.
 
-One Python file, ~150 lines, standard library only, Python 3.8+.
+One Python file, 154 lines, standard library only, Python 3.8+.
 
 ## Why
 
