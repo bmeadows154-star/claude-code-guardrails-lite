@@ -1,5 +1,7 @@
 # claude-code-guardrails-lite
 
+[![tests](https://github.com/bmeadows154-star/claude-code-guardrails-lite/actions/workflows/tests.yml/badge.svg)](https://github.com/bmeadows154-star/claude-code-guardrails-lite/actions/workflows/tests.yml)
+
 A Claude Code `PreToolUse` hook that refuses two commands before your agent
 runs them:
 
@@ -69,7 +71,8 @@ python3 test_hook.py
 That runs 20 payloads: 11 destructive commands and 9 routine ones, including the
 false-positive cases. This lite hook is expected to deny 8 of the 11 and allow
 all 9 safe commands; the suite prints which three dangerous commands it lets
-through, so the gap is visible instead of implied.
+through, so the gap is visible instead of implied. The same suite runs in CI on
+every push, on Python 3.8 and 3.12.
 
 ## The payload list
 
