@@ -128,6 +128,15 @@ thing and you do not need it.
 - Not tested against every Claude Code release. If hooks are ignored on your
   version, the hook cannot help you.
 
+## Related
+
+Paid, separate, and linked once each — nothing above depends on them:
+
+- **[Claude Code Hooks Cookbook](https://meadowlark268.gumroad.com/l/claude-code-hooks-cookbook)** — $19. Five hooks of this shape: protect files, gate commits on secrets, block publishes, keep credentials out of prompts, refuse a red build.
+- **[The Small Product Playbook](https://meadowlark268.gumroad.com/l/small-product-playbook)** — $24. How the free/paid line in a repo like this one gets drawn, priced and shipped.
+- **[AI Consulting Starter Kit](https://meadowlark268.gumroad.com/l/ai-consulting-starter-kit)** — $29. Proposal, SOW clauses and fixed-fee pricing for handing a client a small, tested artefact like this one.
+- **[CLAUDE.md Starter for Next.js 15 + SQLite](https://meadowlark268.gumroad.com/l/claude-md-starter-nextjs-sqlite)** — $7. Shapes what the agent writes; this hook shapes what it may run.
+
 ## License
 
 MIT — see `LICENSE`. Use it, fork it, ship it inside your own tooling.
