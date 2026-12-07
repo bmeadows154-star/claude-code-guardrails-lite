@@ -17,6 +17,10 @@ and auto-approve settings are untouched.
 
 One Python file, 154 lines, standard library only, Python 3.8+.
 
+Try it in the browser first, no install — paste a command and see whether the hook
+denies it, including the three commands it does not catch:
+**https://guardrails-hook-demo-8jwhh0.freebuff.site**
+
 ## Why
 
 You approve the tool call, so the only place to stop a destructive command is
